@@ -40,7 +40,7 @@ import { AdminPanel } from './components/AdminPanel';
 import { DiyaLightingModal } from './components/DiyaLightingModal';
 import { useLanguage } from './i18n/LanguageContext';
 
-import { Flame, Sparkles, Heart, Calendar, Image as ImageIcon, MapPin, Phone } from 'lucide-react';
+import { Flame, Sparkles, Heart, Calendar, Image as ImageIcon, MapPin } from 'lucide-react';
 
 export default function App() {
   const { t } = useLanguage();
@@ -377,10 +377,6 @@ export default function App() {
             <span className="flex items-center gap-1.5">
               <MapPin className="w-4 h-4 text-[#ffd700]" />
               {t.footerLocation}
-            </span>
-            <span className="flex items-center gap-1.5">
-              <Phone className="w-4 h-4 text-[#ffd700]" />
-              {t.footerPhone}
             </span>
           </div>
 

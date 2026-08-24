@@ -134,7 +134,6 @@ export interface Translations {
 
   // Footer
   footerLocation: string;
-  footerPhone: string;
   footerRights: string;
   footerOrganizedBy: string;
 }
@@ -263,7 +262,6 @@ export const translations: Record<Language, Translations> = {
     saveMembersList: 'Save Members List',
 
     footerLocation: 'Pundal Village Mandap Grounds',
-    footerPhone: '+91 98310 12345',
     footerRights: '© 2026 Pundal Durga Puja Committee. All rights reserved.',
     footerOrganizedBy: 'Organized with devotion by Pundal villagers',
   },
@@ -391,7 +389,6 @@ export const translations: Record<Language, Translations> = {
     saveMembersList: 'ସଦସ୍ୟ ତାଲିକା ସଂରକ୍ଷଣ କରନ୍ତୁ',
 
     footerLocation: 'ପୁଣ୍ଡାଲ ଗ୍ରାମ ମଣ୍ଡପ ପ୍ରାଙ୍ଗଣ',
-    footerPhone: '+91 98310 12345',
     footerRights: '© ୨୦୨୬ ପୁଣ୍ଡାଲ ଦୁର୍ଗା ପୂଜା କମିଟି। ସମସ୍ତ ଅଧିକାର ସଂରକ୍ଷିତ।',
     footerOrganizedBy: 'ପୁଣ୍ଡାଲ ଗ୍ରାମବାସୀଙ୍କ ଦ୍ୱାରା ଭକ୍ତିର ସହ ଆୟୋଜିତ',
   },
@@ -519,7 +516,6 @@ export const translations: Record<Language, Translations> = {
     saveMembersList: 'सदस्य सूची सहेजें',
 
     footerLocation: 'पुंडाल ग्राम मंडप प्रांगण',
-    footerPhone: '+91 98310 12345',
     footerRights: '© 2026 पुंडाल दुर्गा पूजा समिति। सर्वाधिकार सुरक्षित।',
     footerOrganizedBy: 'पुंडाल ग्रामवासियों द्वारा श्रद्धापूर्वक आयोजित',
   },
